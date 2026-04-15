@@ -1,0 +1,10 @@
+{
+  "name": "Aus Banheiro",
+  "description": "Extensão criada para calcular o tempo de ausência para o banheiro",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "/imgs/homem-sentado-no-banheiro.png"
+  }
+}

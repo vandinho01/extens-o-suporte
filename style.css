@@ -1,0 +1,21 @@
+.timer{
+    display: flex;
+    justify-content: center;
+}
+
+body{
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+}
+
+.images{
+    display: flex;
+    justify-content: center;
+}
+.button{
+    border: none;
+    border-radius: 5px;
+    background-color: #428d70;
+    color: #fff;
+}
