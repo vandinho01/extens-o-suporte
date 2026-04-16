@@ -13,9 +13,26 @@ body{
     display: flex;
     justify-content: center;
 }
-.button{
+.btn-start{
     border: none;
     border-radius: 5px;
     background-color: #428d70;
     color: #fff;
+}
+
+.ban{
+    display:none
+}
+
+h2{
+        display: flex;
+    justify-content: center;
+}
+.btn-stop{
+    display: none;
+    border: none;
+    border-radius: 5px;
+    background-color: #428d70;
+    color: #fff;
+    justify-content: center;
 }
