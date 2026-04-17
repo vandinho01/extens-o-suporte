@@ -1,3 +1,4 @@
+/*
 .timer{
     display: flex;
     justify-content: center;
@@ -35,4 +36,115 @@ h2{
     background-color: #428d70;
     color: #fff;
     justify-content: center;
+}
+
+*/
+
+/* Estilo Moderno para Extensão de Cronômetro de Banheiro */
+
+:root {
+    --primary-color: #428d70;
+    --primary-hover: #36755d;
+    --bg-color: #f8f9fa;
+    --text-color: #333;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --border-radius: 8px;
+}
+
+body {
+    width: 160px; /* Aumentado levemente para melhor legibilidade */
+    padding: 15px;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: var(--text-color);
+}
+
+.images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    padding: 8px;
+    border-radius: 50%;
+    box-shadow: var(--shadow);
+    width: 50px;
+    height: 50px;
+}
+
+.images img {
+    transition: transform 0.3s ease;
+}
+
+.ban {
+    display: none; /* Mantido conforme original, controlado pelo JS */
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    background: white;
+    padding: 5px 15px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.separator {
+    margin: 0 2px;
+    opacity: 0.6;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: var(--shadow);
+}
+
+.btn-start {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.btn-start:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+.btn-start:active {
+    transform: translateY(0);
+}
+
+.btn-stop {
+    display: none; /* Mantido conforme original, controlado pelo JS */
+    background-color: #d9534f; /* Vermelho para parar */
+    color: #fff;
+}
+
+.btn-stop:hover {
+    background-color: #c9302c;
+    transform: translateY(-1px);
+}
+
+/* Estilo para quando o stop estiver visível (flex para centralizar texto) */
+.btn-stop[style*="display: block"], 
+.btn-stop[style*="display: flex"] {
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
 }
