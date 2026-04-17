@@ -2,8 +2,8 @@ const minutesEl = document.querySelector('#minutes')
 const secondsEl = document.querySelector('#seconds')
 const btnStart = document.querySelector('.btn-start');
 const noBanheiro = document.querySelector('.ban');
-const man = document.querySelector('.man')
-const btnStop = document.querySelector('.btn-stop')
+const man = document.querySelector('.man');
+const btnStop = document.querySelector('.btn-stop');
 
 let interval;
 let minutes = 0;
@@ -48,5 +48,8 @@ btnStop.addEventListener('click', () => {
     man.style.display = '';
 
     isPaused = true;
+
+    clearInterval(interval);
+    interval = null;
 
 })
